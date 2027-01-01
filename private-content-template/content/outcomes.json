@@ -1,0 +1,62 @@
+[
+  {
+    "id": "reclaim-body",
+    "year": 2027,
+    "title": "Reclaim My Body",
+    "description": "TBD",
+    "successLooksLike": "TBD",
+    "status": "TBD",
+    "milestoneIds": [],
+    "projectIds": []
+  },
+  {
+    "id": "deepen-relationships",
+    "year": 2027,
+    "title": "Deepen Relationships, Family & Faith",
+    "description": "TBD",
+    "successLooksLike": "TBD",
+    "status": "TBD",
+    "milestoneIds": [],
+    "projectIds": []
+  },
+  {
+    "id": "rebuild-intellectual-life",
+    "year": 2027,
+    "title": "Rebuild My Intellectual Life",
+    "description": "TBD",
+    "successLooksLike": "TBD",
+    "status": "TBD",
+    "milestoneIds": [],
+    "projectIds": []
+  },
+  {
+    "id": "create-practice-adventure",
+    "year": 2027,
+    "title": "Create, Practice & Adventure",
+    "description": "TBD",
+    "successLooksLike": "TBD",
+    "status": "TBD",
+    "milestoneIds": [],
+    "projectIds": []
+  },
+  {
+    "id": "financial-career-freedom",
+    "year": 2027,
+    "title": "Increase Financial & Career Freedom",
+    "description": "TBD",
+    "successLooksLike": "TBD",
+    "status": "TBD",
+    "milestoneIds": [],
+    "projectIds": []
+  },
+  {
+    "id": "richer-everyday-life",
+    "year": 2027,
+    "title": "Build a Richer Everyday Life",
+    "description": "TBD",
+    "successLooksLike": "TBD",
+    "status": "TBD",
+    "milestoneIds": [],
+    "projectIds": []
+  }
+]

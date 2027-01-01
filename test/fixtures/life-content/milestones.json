@@ -1,0 +1,9 @@
+[
+  {
+    "id": "example-milestone",
+    "title": "Example milestone",
+    "quarterId": "2027-Q1",
+    "outcomeIds": ["example-outcome"],
+    "status": "planned"
+  }
+]

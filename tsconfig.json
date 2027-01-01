@@ -30,5 +30,5 @@
     ".next/dev/types/**/*.ts",
     "**/*.mts"
   ],
-  "exclude": ["node_modules", "design-handoff"]
+  "exclude": ["node_modules", "design-handoff", "private-content-template"]
 }

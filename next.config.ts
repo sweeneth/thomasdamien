@@ -13,6 +13,18 @@ const nextConfig: NextConfig = {
       },
     ];
   },
+  async headers() {
+    const privateHeaders = [
+      { key: "Cache-Control", value: "private, no-store, max-age=0, must-revalidate" },
+      { key: "X-Robots-Tag", value: "noindex, nofollow" },
+    ];
+    return [
+      { source: "/life", headers: privateHeaders },
+      { source: "/life/:path*", headers: privateHeaders },
+      { source: "/api/life", headers: privateHeaders },
+      { source: "/api/life/:path*", headers: privateHeaders },
+    ];
+  },
 };
 
 export default nextConfig;
