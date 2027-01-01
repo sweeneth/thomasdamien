@@ -1,0 +1,33 @@
+[
+  {
+    "id": "weekly",
+    "kind": "weekly",
+    "prompts": [
+      "What went well?",
+      "What created friction?",
+      "What matters next week?",
+      "Which people or commitments need attention?"
+    ]
+  },
+  {
+    "id": "monthly",
+    "kind": "monthly",
+    "prompts": [
+      "Progress across annual outcomes.",
+      "Habits and routines that are working.",
+      "Important decisions.",
+      "New opportunities to consider.",
+      "Things to stop doing."
+    ]
+  },
+  {
+    "id": "quarterly",
+    "kind": "quarterly",
+    "prompts": [
+      "What changed?",
+      "Which outcomes deserve more or less attention?",
+      "What should be completed, paused, or removed?",
+      "What is the next quarter's focus?"
+    ]
+  }
+]

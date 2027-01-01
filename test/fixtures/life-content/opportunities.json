@@ -1,0 +1,11 @@
+[
+  {
+    "id": "example-opportunity",
+    "title": "Example opportunity",
+    "kind": "link",
+    "sourceUrl": "https://example.com/fixture",
+    "pillarIds": ["example-mind"],
+    "classification": null,
+    "notes": "TBD"
+  }
+]

@@ -1,0 +1,20 @@
+[
+  {
+    "id": "example-project",
+    "kind": "project",
+    "title": "Example project",
+    "status": "idea",
+    "pillarIds": ["example-body"],
+    "outcomeIds": ["example-outcome"],
+    "notes": "TBD"
+  },
+  {
+    "id": "example-practice",
+    "kind": "practice",
+    "title": "Example practice",
+    "status": "exploring",
+    "pillarIds": ["example-mind"],
+    "outcomeIds": [],
+    "notes": "TBD"
+  }
+]

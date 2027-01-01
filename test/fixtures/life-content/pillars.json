@@ -1,0 +1,20 @@
+[
+  {
+    "id": "example-body",
+    "title": "Example Body",
+    "vision": "TBD",
+    "standard": "TBD",
+    "outcomeIds": ["example-outcome"],
+    "resourceIds": [],
+    "workspaceLinks": []
+  },
+  {
+    "id": "example-mind",
+    "title": "Example Mind",
+    "vision": "TBD",
+    "standard": "TBD",
+    "outcomeIds": [],
+    "resourceIds": [],
+    "workspaceLinks": []
+  }
+]

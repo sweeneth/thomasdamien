@@ -1,0 +1,13 @@
+{
+  "year": "2032-01",
+  "sections": [
+    { "id": "physical-vitality", "title": "Physical vitality", "body": "TBD" },
+    { "id": "love-marriage-fatherhood-family", "title": "Love, marriage, fatherhood, and family", "body": "TBD" },
+    { "id": "faith-and-character", "title": "Faith and character", "body": "TBD" },
+    { "id": "work-and-financial-freedom", "title": "Meaningful work and financial freedom", "body": "TBD" },
+    { "id": "intellectual-life", "title": "Intellectual life", "body": "TBD" },
+    { "id": "creative-production", "title": "Creative production", "body": "TBD" },
+    { "id": "adventure-and-mastery", "title": "Adventure and mastery", "body": "TBD" },
+    { "id": "home-and-community", "title": "Home and community", "body": "TBD" }
+  ]
+}

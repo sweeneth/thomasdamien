@@ -1,0 +1,9 @@
+[
+  {
+    "id": "example-book",
+    "title": "Example Book",
+    "author": "Fixture Author",
+    "shelf": "reference",
+    "notes": "TBD"
+  }
+]

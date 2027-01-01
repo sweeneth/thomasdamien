@@ -1,0 +1,12 @@
+[
+  {
+    "id": "example-outcome",
+    "year": 2027,
+    "title": "Example Outcome",
+    "description": "TBD",
+    "successLooksLike": "TBD",
+    "status": "TBD",
+    "milestoneIds": ["example-milestone"],
+    "projectIds": ["example-project"]
+  }
+]

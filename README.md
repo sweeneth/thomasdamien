@@ -24,6 +24,8 @@ Import the repo on Vercel as a Next.js project. The build command is `npm run bu
 
 The domain is **thomasdamien.com**. Attach it in the Vercel project, then point DNS at Vercel. DNS is not set in this repo.
 
+The private Life Architecture dashboard lives at `/life`. Setup, env vars, and maintenance are in `docs/life-architecture.md`.
+
 ## Edit the copy
 
 Everything a visitor reads is in `lib/content.ts`. The approved reference, brand tokens, and source assets live in `design-handoff/`.

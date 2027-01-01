@@ -1,0 +1,18 @@
+[
+  {
+    "id": "2027-Q1",
+    "year": 2027,
+    "theme": "Example Foundation",
+    "focus": "TBD",
+    "milestoneIds": ["example-milestone"],
+    "projectIds": ["example-project"]
+  },
+  {
+    "id": "2027-Q2",
+    "year": 2027,
+    "theme": "Example Momentum",
+    "focus": "TBD",
+    "milestoneIds": [],
+    "projectIds": []
+  }
+]

@@ -1,0 +1,74 @@
+[
+  {
+    "id": "body-vitality",
+    "title": "Body & Vitality",
+    "vision": "TBD",
+    "standard": "TBD",
+    "outcomeIds": ["reclaim-body"],
+    "resourceIds": [],
+    "workspaceLinks": []
+  },
+  {
+    "id": "love-family",
+    "title": "Love & Family",
+    "vision": "TBD",
+    "standard": "TBD",
+    "outcomeIds": ["deepen-relationships"],
+    "resourceIds": [],
+    "workspaceLinks": []
+  },
+  {
+    "id": "faith-character",
+    "title": "Faith & Character",
+    "vision": "TBD",
+    "standard": "TBD",
+    "outcomeIds": ["deepen-relationships"],
+    "resourceIds": [],
+    "workspaceLinks": []
+  },
+  {
+    "id": "freedom-career",
+    "title": "Freedom & Career",
+    "vision": "TBD",
+    "standard": "TBD",
+    "outcomeIds": ["financial-career-freedom"],
+    "resourceIds": [],
+    "workspaceLinks": []
+  },
+  {
+    "id": "purpose-contribution",
+    "title": "Purpose & Contribution",
+    "vision": "TBD",
+    "standard": "TBD",
+    "outcomeIds": [],
+    "resourceIds": [],
+    "workspaceLinks": []
+  },
+  {
+    "id": "adventure-mastery",
+    "title": "Adventure & Mastery",
+    "vision": "TBD",
+    "standard": "TBD",
+    "outcomeIds": ["create-practice-adventure"],
+    "resourceIds": [],
+    "workspaceLinks": []
+  },
+  {
+    "id": "mind-creation",
+    "title": "Mind & Creation",
+    "vision": "TBD",
+    "standard": "TBD",
+    "outcomeIds": ["rebuild-intellectual-life", "create-practice-adventure"],
+    "resourceIds": [],
+    "workspaceLinks": []
+  },
+  {
+    "id": "home-community",
+    "title": "Home & Community",
+    "vision": "TBD",
+    "standard": "TBD",
+    "outcomeIds": ["richer-everyday-life"],
+    "resourceIds": [],
+    "workspaceLinks": []
+  }
+]

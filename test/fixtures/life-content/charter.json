@@ -1,0 +1,8 @@
+{
+  "version": "fixture-0",
+  "northStarYear": "2032-01",
+  "motto": "This file is fake local data for development and tests.",
+  "principles": ["TBD"],
+  "nonPriorities": ["TBD"],
+  "operatingRhythm": "TBD"
+}
